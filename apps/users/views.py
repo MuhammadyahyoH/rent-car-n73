@@ -24,8 +24,3 @@ class ProfileAPIView(RetrieveUpdateAPIView):
 class PasswordResetRequestAPIView(GenericAPIView):
     """POST /api/v1/users/password-reset/ — Request a password reset email."""
     pass
-
-
-class PasswordResetConfirmAPIView(GenericAPIView):
-    """POST /api/v1/users/password-reset/confirm/ — Confirm password reset with token."""
-    pass
